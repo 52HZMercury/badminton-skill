@@ -1,0 +1,6 @@
+【预约状态】：{{status}}
+【场馆信息】：{{fieldName}} - {{placeName}}
+【预约日期】：{{targetDate}}
+【时间段】：{{startTime}} - {{endTime}}
+
+请及时登录系统查看并完成付款！
